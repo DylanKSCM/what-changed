@@ -69,7 +69,7 @@ python scoring/score.py --show      the score, with every mistake (about two min
 python tests/browser_check.py       optional: opens the page in Chrome (needs Playwright)
 ```
 
-The saved results are in `docs/`. The first run can't be repeated exactly, because the tool has been fixed since.
+The saved results are in `docs/`. To repeat the second run, add `--first 2000`. The first run can't be repeated exactly, because the tool has been fixed since.
 
 **Speed:** two files of 200,000 rows and 6 columns took 7 seconds as CSV and 39 as Excel.
 
