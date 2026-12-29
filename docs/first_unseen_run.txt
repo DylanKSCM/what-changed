@@ -1,0 +1,120 @@
+168 made-up histories: 116 end with a problem, 52 with something harmless.
+
+Problem on the last day                   Caught   Of those, dont use it
+cut mid-line                            10 of 10              10
+cut between lines                       10 of 10               9
+rows missing                             3 of 10               1
+rows doubled                            10 of 10               3
+same file again                          6 of 6                6
+old file again                           4 of 4                2
+column went blank                        9 of 10               2
+column turned to text                   10 of 10               1
+column missing                          10 of 10              10
+labels replaced                          7 of 10               1
+numbers 10 or 100 times too big          9 of 10               8
+unplanned price change                   1 of 6                0
+IDs lost their format                   10 of 10              10
+All                                     99 of 116             63
+Touching under 10% of rows              13 of 25               3
+10% to 30%                              30 of 35              15
+Over 30%                                26 of 26              17
+
+Harmless on the last day                False alarms
+ordinary day                             1 of 10
+weekend dip                              0 of 2
+planned price rise                       0 of 4
+small price rise in one group            1 of 4
+a store or customer closed               0 of 6
+month-end spike                          0 of 2
+reordered and reformatted                0 of 10
+nothing changed, as often happens        1 of 4
+new group added                          0 of 4
+a few IDs renamed                        0 of 6
+All                                      3 of 52
+
+False alarms on the ordinary days before that: 64 of 2,953
+Changes found exactly: 6,303 of 6,303 comparisons (158 of 158 last days; files cut mid-line aren't counted, because their last row is half there)
+FALSE ALARM on an ordinary day cut mid-line orders 1000 2026-02-07 ["The last 6 rows of the previous file are all missing, so today's may have been cut off."]
+FALSE ALARM on an ordinary day cut mid-line orders 1001 2026-01-30 ["364 rows today. The last 10 files had about 239, so that's 52% more."]
+FALSE ALARM on an ordinary day cut mid-line stores 1001 2026-02-24 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day cut mid-line agreement 1001 2026-02-25 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day cut between lines orders 1000 2026-01-30 ["258 rows today. The last 3 Fridays had about 166, so that's 55% more."]
+FALSE ALARM on an ordinary day cut between lines stores 1001 2026-02-24 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day cut between lines agreement 1001 2026-02-18 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day cut between lines agreement 1001 2026-02-20 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+MISSED rows missing prices 1000 11% of rows []
+MISSED rows missing stock 1001 5% of rows []
+MISSED rows missing orders 1000 7% of rows []
+MISSED rows missing orders 1001 7% of rows []
+FALSE ALARM on an ordinary day rows missing orders 1001 2026-02-27 ["419 rows today. The last 3 Fridays had about 244, so that's 72% more."]
+MISSED rows missing stores 1000 5% of rows []
+FALSE ALARM on an ordinary day rows missing stores 1000 2026-03-18 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day rows missing stores 1000 2026-03-19 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+MISSED rows missing stores 1001 7% of rows []
+MISSED rows missing agreement 1001 9% of rows []
+FALSE ALARM on an ordinary day rows missing agreement 1001 2026-02-11 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day rows missing agreement 1001 2026-02-16 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day rows doubled orders 1001 2026-01-30 ["483 rows today. The last 3 Fridays had about 284, so that's 70% more."]
+FALSE ALARM on an ordinary day rows doubled stores 1000 2026-02-27 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day rows doubled stores 1001 2026-02-17 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day rows doubled stores 1001 2026-02-20 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day rows doubled agreement 1001 2026-02-13 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day same file again orders 1000 2026-02-27 ["515 rows today. The last 3 Fridays had about 322, so that's 60% more."]
+FALSE ALARM on an ordinary day old file again orders 1000 2026-01-30 ["554 rows today. The last 10 files had about 344, so that's 61% more."]
+MISSED column went blank stock 1001 2% of rows []
+FALSE ALARM on an ordinary day column went blank orders 1001 2026-01-30 ["364 rows today. The last 3 Fridays had about 230, so that's 58% more."]
+FALSE ALARM on an ordinary day column went blank orders 1001 2026-02-15 ["Value: the column adds up to 310,384.93. The last 5 Sundays came to about 258,010.34, so it's up 20.3%."]
+FALSE ALARM on an ordinary day column went blank stores 1000 2026-03-17 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day column went blank stores 1000 2026-03-24 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day column turned to text stores 1000 2026-03-02 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day column turned to text stores 1001 2026-02-06 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day column turned to text agreement 1000 2026-03-18 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day column turned to text agreement 1000 2026-03-23 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day column turned to text agreement 1001 2026-02-02 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day column turned to text agreement 1001 2026-02-04 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day column turned to text agreement 1001 2026-02-11 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day column turned to text agreement 1001 2026-02-16 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day column missing orders 1000 2026-02-28 ["The last 7 rows of the previous file are all missing, so today's may have been cut off."]
+FALSE ALARM on an ordinary day column missing agreement 1000 2026-03-03 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+MISSED labels replaced prices 1000 10% of rows []
+MISSED labels replaced prices 1001 3% of rows []
+FALSE ALARM on an ordinary day labels replaced stores 1001 2026-02-18 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day labels replaced stores 1001 2026-02-25 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+MISSED labels replaced agreement 1000 4% of rows []
+FALSE ALARM on an ordinary day labels replaced agreement 1001 2026-02-27 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day numbers 10 or 100 times too big orders 1000 2026-02-27 ["285 rows today. The last 10 files had about 177, so that's 61% more."]
+MISSED numbers 10 or 100 times too big stores 1000 3% of rows []
+MISSED unplanned price change prices 1000 21% of rows []
+MISSED unplanned price change prices 1001 6% of rows []
+MISSED unplanned price change stock 1000 14% of rows []
+MISSED unplanned price change stock 1001 21% of rows []
+MISSED unplanned price change agreement 1000 10% of rows []
+FALSE ALARM on an ordinary day IDs lost their format orders 1000 2026-02-27 ["389 rows today. The last 3 Fridays had about 242, so that's 61% more."]
+FALSE ALARM on an ordinary day IDs lost their format orders 1001 2026-02-27 ["373 rows today. The last 3 Fridays had about 237, so that's 57% more."]
+FALSE ALARM on an ordinary day IDs lost their format stores 1000 2026-02-13 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day IDs lost their format stores 1000 2026-02-16 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day IDs lost their format agreement 1001 2026-02-16 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day IDs lost their format agreement 1001 2026-02-25 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day ordinary day orders 1001 2026-02-06 ["Value: the column adds up to 461,526.16. The last 3 Fridays came to about 587,877.93, so it's down 21.5%."]
+FALSE ALARM ordinary day stores 1000 None ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day ordinary day agreement 1000 2026-02-18 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day ordinary day agreement 1001 2026-02-05 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day ordinary day agreement 1001 2026-02-19 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM small price rise in one group stock 1001 None ['Unit Cost: 68 of 218 rows changed. Most went up 3%. Usually it\'s about 0%. If that was planned, add it to "planned" in the settings.']
+FALSE ALARM on an ordinary day a store or customer closed stores 1000 2026-02-12 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day a store or customer closed stores 1001 2026-02-02 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day a store or customer closed stores 1001 2026-02-05 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day a store or customer closed stores 1001 2026-02-16 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day a store or customer closed agreement 1000 2026-02-13 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day a store or customer closed agreement 1001 2026-02-27 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day a store or customer closed agreement 1001 2026-03-09 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day reordered and reformatted orders 1000 2026-01-30 ["295 rows today. The last 3 Fridays had about 177, so that's 67% more."]
+FALSE ALARM on an ordinary day reordered and reformatted agreement 1000 2026-02-25 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day reordered and reformatted agreement 1001 2026-02-20 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day nothing changed, as often happens stores 1000 2026-03-11 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day nothing changed, as often happens stores 1001 2026-02-09 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM nothing changed, as often happens agreement 1000 None ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+FALSE ALARM on an ordinary day nothing changed, as often happens agreement 1000 2026-02-23 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day a few IDs renamed orders 1000 2026-02-28 ["The last 7 rows of the previous file are all missing, so today's may have been cut off."]
+FALSE ALARM on an ordinary day a few IDs renamed stores 1000 2026-02-02 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 0% of the time.']
+FALSE ALARM on an ordinary day a few IDs renamed stores 1001 2026-02-25 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']

@@ -1,0 +1,25 @@
+{
+  "key": [],
+  "ignore": [],
+  "renamed": {},
+  "planned": [],
+  "sheet": null,
+  "day_first": null,
+  "date_column": null,
+  "checks": {
+    "fewer_rows": {"look": 0.10, "stop": 0.30},
+    "more_rows": {"look": 0.25, "stop": 0.90},
+    "ids_gone": {"look": 0.15, "stop": 0.50},
+    "cut_off": {"look": 0.02, "stop": 0.10},
+    "broken_lines": {"look": 0, "stop": 0.05},
+    "missing_column": {"look": null, "stop": 0},
+    "went_blank": {"look": 0.05, "stop": 0.50},
+    "type_changed": {"look": 0.02, "stop": 0.50},
+    "new_values": {"look": 0.10, "stop": 0.50},
+    "repeated_ids": {"look": 0, "stop": 0.20},
+    "many_changed": {"look": 0.25, "stop": null},
+    "totals_moved": {"look": 0.20, "stop": 0.60},
+    "stale": {"look": 0.25, "stop": 0.10},
+    "old_date": {"look": 2, "stop": 7}
+  }
+}

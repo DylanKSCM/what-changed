@@ -1,0 +1,75 @@
+168 made-up histories: 116 end with a problem, 52 with something harmless.
+
+Problem on the last day                   Caught   Of those, dont use it
+cut mid-line                            10 of 10               9
+cut between lines                        8 of 10               6
+rows missing                             6 of 10               4
+rows doubled                            10 of 10               5
+same file again                          6 of 6                6
+old file again                           4 of 4                4
+column went blank                        9 of 10               4
+column turned to text                   10 of 10               3
+column missing                          10 of 10              10
+labels replaced                          9 of 10               1
+numbers 10 or 100 times too big         10 of 10              10
+unplanned price change                   2 of 6                0
+IDs lost their format                   10 of 10              10
+All                                    104 of 116             72
+Touching under 10% of rows              18 of 28               7
+10% to 30%                              26 of 28               9
+Over 30%                                30 of 30              26
+
+Harmless on the last day                False alarms
+ordinary day                             0 of 10
+weekend dip                              0 of 2
+planned price rise                       0 of 4
+small price rise in one group            0 of 4
+a store or customer closed               0 of 6
+month-end spike                          0 of 2
+reordered and reformatted                0 of 10
+nothing changed, as often happens        0 of 4
+new group added                          0 of 4
+a few IDs renamed                        0 of 6
+All                                      0 of 52
+
+False alarms on the ordinary days before that: 26 of 2,958
+Changes found exactly: 6,308 of 6,308 comparisons (158 of 158 last days; files cut mid-line aren't counted, because their last row is half there)
+ID columns, when not told: found 168, asked 0, wrong 0
+FALSE ALARM on an ordinary day cut mid-line orders 2000 2026-01-30 ["414 rows today. The last 3 Fridays had about 260, so that's 59% more."]
+FALSE ALARM on an ordinary day cut mid-line agreement 2001 2026-02-26 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 14% of the time.']
+FALSE ALARM on an ordinary day cut mid-line agreement 2001 2026-03-09 ['Nothing has changed since the last file, so it may be an old copy. Past files like it were unchanged 20% of the time.']
+MISSED cut between lines stock 2000 1% of rows []
+FALSE ALARM on an ordinary day cut between lines orders 2000 2026-02-27 ["268 rows today. The last 3 Fridays had about 166, so that's 61% more."]
+MISSED cut between lines agreement 2000 1% of rows []
+MISSED rows missing prices 2001 10% of rows []
+MISSED rows missing stock 2001 7% of rows []
+FALSE ALARM on an ordinary day rows missing orders 2000 2026-01-30 ["330 rows today. The last 3 Fridays had about 203, so that's 63% more."]
+MISSED rows missing orders 2001 7% of rows []
+FALSE ALARM on an ordinary day rows missing orders 2001 2026-02-27 ["580 rows today. The last 3 Fridays had about 359, so that's 62% more."]
+MISSED rows missing agreement 2001 2% of rows []
+FALSE ALARM on an ordinary day rows doubled orders 2000 2026-01-30 ["277 rows today. The last 3 Fridays had about 172, so that's 61% more."]
+FALSE ALARM on an ordinary day rows doubled orders 2000 2026-02-01 ['Due: the newest date is 3 days before today.']
+FALSE ALARM on an ordinary day same file again orders 2000 2026-01-30 ["373 rows today. The last 3 Fridays had about 231, so that's 61% more."]
+FALSE ALARM on an ordinary day old file again orders 2000 2026-01-30 ["247 rows today. The last 3 Fridays had about 161, so that's 53% more."]
+FALSE ALARM on an ordinary day old file again orders 2000 2026-01-31 ["The last 7 rows of the previous file are all missing, so today's may have been cut off."]
+FALSE ALARM on an ordinary day old file again orders 2001 2026-03-05 ["Value: the column adds up to 444,914.24. The last 3 Thursdays came to about 358,542.49, so it's up 24.1%."]
+FALSE ALARM on an ordinary day old file again orders 2001 2026-03-22 ["Value: the column adds up to 188,865.11. The last 5 Sundays came to about 239,327.19, so it's down 21.1%."]
+MISSED column went blank prices 2000 3% of rows []
+FALSE ALARM on an ordinary day column went blank orders 2000 2026-01-30 ["555 rows today. The last 10 files had about 328, so that's 69% more."]
+FALSE ALARM on an ordinary day column turned to text orders 2000 2026-02-27 ["368 rows today. The last 10 files had about 220, so that's 67% more."]
+FALSE ALARM on an ordinary day column turned to text orders 2000 2026-02-28 ["Quantity: the column adds up to 3,089. Past weekends came to about 2,513.50, so it's up 22.9%."]
+FALSE ALARM on an ordinary day column turned to text orders 2000 2026-03-02 ["Quantity: the column adds up to 5,044. The last 3 Mondays came to about 4,137, so it's up 21.9%."]
+FALSE ALARM on an ordinary day column turned to text orders 2000 2026-03-03 ["Quantity: the column adds up to 5,168. The last 3 Tuesdays came to about 4,221, so it's up 22.4%."]
+FALSE ALARM on an ordinary day column turned to text orders 2001 2026-02-27 ["490 rows today. The last 3 Fridays had about 299, so that's 64% more."]
+MISSED labels replaced prices 2001 8% of rows []
+FALSE ALARM on an ordinary day labels replaced orders 2000 2026-01-30 ["431 rows today. The last 3 Fridays had about 276, so that's 56% more."]
+FALSE ALARM on an ordinary day labels replaced orders 2001 2026-01-30 ["476 rows today. The last 3 Fridays had about 303, so that's 57% more."]
+FALSE ALARM on an ordinary day numbers 10 or 100 times too big orders 2000 2026-01-30 ["301 rows today. The last 10 files had about 196, so that's 53% more."]
+MISSED unplanned price change prices 2000 25% of rows []
+MISSED unplanned price change prices 2001 25% of rows []
+MISSED unplanned price change stock 2001 6% of rows []
+MISSED unplanned price change agreement 2000 9% of rows []
+FALSE ALARM on an ordinary day ordinary day orders 2000 2026-01-30 ["561 rows today. The last 3 Fridays had about 337, so that's 66% more."]
+FALSE ALARM on an ordinary day ordinary day orders 2001 2026-01-30 ["411 rows today. The last 3 Fridays had about 257, so that's 60% more."]
+FALSE ALARM on an ordinary day weekend dip orders 2000 2026-01-30 ["377 rows today. The last 3 Fridays had about 235, so that's 60% more."]
+FALSE ALARM on an ordinary day reordered and reformatted orders 2000 2026-01-30 ["532 rows today. The last 3 Fridays had about 330, so that's 61% more."]
